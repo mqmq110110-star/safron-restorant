@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مطعم صفرون</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="aloan.css" />
+</head>
+<body>
+  <div class="bg-orb orb-one"></div>
+  <div class="bg-orb orb-two"></div>
+
+  <div class="lang-switcher glass" aria-label="Language switcher">
+    <button class="lang-btn active" data-lang="ar">ع</button>
+    <button class="lang-btn" data-lang="en">EN</button>
+  </div>
+
+  <header class="header glass">
+    <div class="container nav-wrap">
+      <a href="#home" class="logo">
+        <span>S</span>
+        <div>
+          <h3 data-i18n="brandName">صفرون</h3>
+          <p data-i18n="brandType">مطعم</p>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#menu" data-i18n="navMenu">القائمة</a>
+        <a href="#about" data-i18n="navAbout">عن المطعم</a>
+        <a href="#map" data-i18n="navMap">الموقع</a>
+        <a href="#contact" data-i18n="navContact">اتصل بنا</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary nav-btn" data-i18n="navReserve">حجز طاولة</a>
+      <button class="menu-toggle" aria-label="فتح القائمة">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow" data-i18n="heroEyebrow">تجربة طهي مميزة</p>
+          <h1 data-i18n="heroTitle">أطباق تجمع بين الذوق الفاخر والدفء العربي</h1>
+          <p class="lead" data-i18n="heroLead">استمتع بمذاق مميز من أشهر الوصفات، يقدمها لك مطعم Saffron Bloom في أجواء عصرية تخطف الأنظار.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary" data-i18n="heroBtnMenu">اطلع على القائمة</a>
+            <a href="#map" class="btn btn-secondary" data-i18n="heroBtnMap">موقع المطعم</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>4.9</strong>
+              <span data-i18n="statRating">تقييم الزوار</span>
+            </div>
+            <div>
+              <strong>20+</strong>
+              <span data-i18n="statDishes">نوع من الأطباق</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span data-i18n="statService">خدمة الطلبات</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card glass">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="وجبة مطعم" />
+          <div class="hero-card-info">
+            <span data-i18n="offerLabel">عرض اليوم</span>
+            <h3 data-i18n="offerTitle">برياني لحم + سلطة خضراء</h3>
+            <p data-i18n="offerPrice">75 ريال</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow" data-i18n="aboutEyebrow">عن المطعم</p>
+          <h2 data-i18n="aboutTitle">رائحة المطبخ العربي في قلب المدينة</h2>
+          <p data-i18n="aboutText">نحن نبحث عن خلق لحظات لا تُنسى من خلال مزيج من المكونات الطازجة، الإعدادات الدقيقة، والخدمة الراقية. كل طبق في مطعمنا يروي قصة من الجودة والاهتمام بالتفاصيل.</p>
+          <ul class="about-list">
+            <li data-i18n="aboutItem1">مكونات طازجة يوميًا</li>
+            <li data-i18n="aboutItem2">أجواء عصرية ومريحة</li>
+            <li data-i18n="aboutItem3">خدمة سريعة واحترافية</li>
+          </ul>
+        </div>
+        <div class="about-card glass">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="مطبخ المطعم" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="menuEyebrow">القائمة</p>
+          <h2 data-i18n="menuTitle">اكتشف تشكيلتنا المميزة</h2>
+        </div>
+        <div class="menu-tabs">
+          <button class="tab-btn active" data-filter="all" data-i18n="menuAll">الكل</button>
+          <button class="tab-btn" data-filter="appetizers" data-i18n="menuAppetizers">المقبلات</button>
+          <button class="tab-btn" data-filter="main" data-i18n="menuMain">الأطباق الرئيسية</button>
+          <button class="tab-btn" data-filter="drinks" data-i18n="menuDrinks">المشروبات</button>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card glass" data-category="appetizers">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80" alt="حمص" />
+            <div>
+              <div class="card-top">
+                <h3>حمص بالليمون</h3>
+                <span>25 ريال</span>
+              </div>
+              <p>حمص طازج مع عصير الليمون، زيت الزيتون، والبقدونس.</p>
+              <button class="add-order-btn" data-product-id="1" data-product-name="حمص بالليمون" data-product-price="25">أضف الطلب</button>
+            </div>
+          </article>
+          <article class="menu-card glass" data-category="appetizers">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=600&q=80" alt="طاجن" />
+            <div>
+              <div class="card-top">
+                <h3>طاجن الجبن</h3>
+                <span>38 ريال</span>
+              </div>
+              <p>مزيج من الجبن الذائب مع التوابل العربية والخبز الطازج.</p>
+              <button class="add-order-btn" data-product-id="2" data-product-name="طاجن الجبن" data-product-price="38">أضف الطلب</button>
+            </div>
+          </article>
+          <article class="menu-card glass" data-category="main">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="برياني" />
+            <div>
+              <div class="card-top">
+                <h3>برياني لحم</h3>
+                <span>75 ريال</span>
+              </div>
+              <p>أرز منقوع بالتوابل مع لحم مشوي وخلطة من البصل والكزبرة.</p>
+              <button class="add-order-btn" data-product-id="3" data-product-name="برياني لحم" data-product-price="75">أضف الطلب</button>
+            </div>
+          </article>
+          <article class="menu-card glass" data-category="main">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80" alt="شاورما" />
+            <div>
+              <div class="card-top">
+                <h3>شاورما الدجاج</h3>
+                <span>48 ريال</span>
+              </div>
+              <button class="add-order-btn" data-product-id="4" data-product-name="شاورما الدجاج" data-product-price="48">أضف الطلب</button>
+              <p>دجاج متبل مع صوص خاص، يقدم مع خبز طازج وسلطة جانبية.</p>
+            </div>
+          </article>
+          <article class="menu-card glass" data-category="main">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80" alt="ستيك" />
+            <div>
+              <div class="card-top">
+                <h3>ستيك لحم</h3>
+                <span>95 ريال</span>
+              </div>
+              <button class="add-order-btn" data-product-id="5" data-product-name="ستيك لحم" data-product-price="95">أضف الطلب</button>
+              <p>شرائح لحم مشوية على نار هادئة مع بطاطس مقلية وصوص التوابل.</p>
+            </div>
+          </article>
+          <article class="menu-card glass" data-category="drinks">
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=600&q=80" alt="عصير" />
+            <div>
+              <div class="card-top">
+                <h3>عصير ليمون بالنعناع</h3>
+                <span>18 ريال</span>
+              </div>
+              <button class="add-order-btn" data-product-id="6" data-product-name="عصير ليمون بالنعناع" data-product-price="18">أضف الطلب</button>
+              <p>عصير طازج مع لمسة نعناع منعشة ومثلجات خفيفة.</p>
+            </div>
+          </article>
+          <article class="menu-card glass" data-category="drinks">
+            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80" alt="مشروب" />
+            <div>
+              <div class="card-top">
+                <h3>موهيتو فواكه</h3>
+                <span>28 ريال</span>
+              </div>
+              <button class="add-order-btn" data-product-id="7" data-product-name="موهيتو فواكه" data-product-price="28">أضف الطلب</button>
+              <p>مشروب منعش من الفواكه الموسمية مع قطع ثلجية ناعمة.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section map-section" id="map">
+      <div class="container map-grid">
+        <div>
+          <p class="eyebrow" data-i18n="mapEyebrow">موقعنا</p>
+          <h2 data-i18n="mapTitle">نحن في قلب المدينة</h2>
+          <p data-i18n="mapText">يوجد المطعم في شارع الملك فهد، بالقرب من مركز التسوق الرئيسي، ويمكنكم الوصول إليه بسهولة عبر السيارات أو النقل العام.</p>
+          <div class="map-info glass">
+            <h3 data-i18n="mapAddressLabel">العنوان</h3>
+            <p data-i18n="mapAddress">شارع الملك فهد، حي الرياض، السعودية</p>
+            <a href="https://maps.google.com" target="_blank" data-i18n="mapLink">فتح على خرائط Google</a>
+          </div>
+        </div>
+        <div class="map-card glass">
+          <iframe src="https://www.google.com/maps?q=Riyadh%20Saudi%20Arabia&z=14&output=embed" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info glass">
+          <p class="eyebrow" data-i18n="contactEyebrow">تواصل معنا</p>
+          <h2 data-i18n="contactTitle">نحن هنا لخدمتك</h2>
+          <ul>
+            <li><strong data-i18n="contactPhoneLabel">الهاتف:</strong> +966 55 123 4567</li>
+            <li><strong data-i18n="contactEmailLabel">البريد:</strong> info@saffronbloom.com</li>
+            <li><strong data-i18n="contactClosedDayLabel">ملاحظة:</strong> <span data-i18n="contactClosedDay">الجمعة إجازة</span></li>
+            <li><strong>Instagram:</strong> @saffron.bloom</li>
+            <li><strong>Facebook:</strong> Saffron Bloom Restaurant</li>
+          </ul>
+        </div>
+        <form class="contact-form glass">
+          <h3 data-i18n="contactFormTitle">أرسل لنا رسالة</h3>
+          <input type="text" placeholder="الاسم" data-i18n-placeholder="contactNamePlaceholder" />
+          <input type="email" placeholder="البريد الإلكتروني" data-i18n-placeholder="contactEmailPlaceholder" />
+          <input type="text" placeholder="الموضوع" data-i18n-placeholder="contactSubjectPlaceholder" />
+          <textarea rows="5" placeholder="اكتب استفسارك هنا..." data-i18n-placeholder="contactMessagePlaceholder"></textarea>
+          <button type="submit" class="btn btn-primary" data-i18n="contactSubmit">إرسال</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <button class="cart-btn glass" id="cartBtn" aria-label="سلة الطلبات">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="9" cy="21" r="1"></circle>
+      <circle cx="20" cy="21" r="1"></circle>
+      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+    </svg>
+    <span class="cart-count" id="cartCount">0</span>
+  </button>
+
+  <!-- سلة الطلبات -->
+  <div class="cart-modal glass" id="cartModal">
+    <div class="cart-container">
+      <div class="cart-header">
+        <h2>سلة الطلبات</h2>
+        <button class="close-cart" id="closeCart">&times;</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">لا توجد طلبات حالياً</p>
+      </div>
+      <div class="cart-footer" id="cartFooter" style="display: none;">
+        <div class="cart-total">
+          <strong>الإجمالي:</strong>
+          <span id="cartTotal">0</span> ريال
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> Saffron Bloom. <span data-i18n="footerRights">جميع الحقوق محفوظة.</span></p>
+      <div>
+        <a href="#home" data-i18n="footerHome">الصفحة الرئيسية</a>
+        <a href="#menu" data-i18n="footerMenu">القائمة</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="tfa3ol.js"></script>
+</body>
+</html>
